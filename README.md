@@ -1,2 +1,21 @@
-# zuno-aws-2026
-Zuno is an AI-powered voice-first financial assistant built on AWS that helps micro-entrepreneurs create digital financial records from daily conversations.  It enables underserved communities to build financial identity, access credit, and improve economic participation through offline-first, multilingual technology.
+# Zuno — AI Voice Financial Assistant
+
+## Overview
+Zuno is a voice-first AI assistant built on AWS that converts daily conversations into structured financial records for micro-entrepreneurs.
+
+## AWS Services Used
+- Amazon Bedrock
+- AWS Lambda
+- API Gateway
+- Amazon DynamoDB
+- Amazon S3
+- Amazon Cognito
+- Amazon EventBridge
+- Amazon SNS
+- AWS CloudWatch
+
+## Architecture Flow
+Mobile App → API Gateway → Lambda → Bedrock → DynamoDB → S3 → EventBridge → SNS
+
+## Theme
+Community Access & Public Impact
